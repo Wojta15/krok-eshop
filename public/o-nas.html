@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191c18">
+  <title>O nás | KROK</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/shop.js"></script>
+</head>
+<body data-page="about">
+  <a class="skip" href="#main">Přejít na obsah</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+
+      <nav aria-label="Hlavní navigace">
+        <a href="/">Domů</a>
+        <a href="/nabidka.html">Katalog</a>
+        <a href="/o-nas.html" aria-current="page">O nás</a>
+      </nav>
+
+      <a class="cart-link" href="/kosik.html">
+        <span class="bag" aria-hidden="true"></span>
+        Košík <span id="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="about-title">
+      <div class="section-head">
+        <h1 id="about-title">O nás<span>.</span></h1>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-copy">
+          <h2>Studentský projekt</h2>
+          <p>
+            KROK je ukázkový e-shop s teniskami. Vznikl jako školní
+            projekt.
+          </p>
+
+          <h2>Autoři a škola</h2>
+<p>
+  Vojtěch Vodehnal a Jakub Peřina, studenti oboru Informační technologie se zaměřením na vývoj aplikací.<br>
+</p>
+          <address>
+            <strong>SPŠE a VOŠ Pardubice</strong><br>
+            Karla IV. 13<br>
+            530 02 Pardubice
+          </address>
+
+          <a class="text-link"
+             href="https://www.openstreetmap.org/?mlat=50.03738&amp;mlon=15.77975#map=17/50.03738/15.77975">
+            Otevřít větší mapu
+            <span class="arrow up-right" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <iframe
+          class="about-map"
+          title="Interaktivní mapa školy SPŠE a VOŠ Pardubice"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=15.77575%2C50.03558%2C15.78375%2C50.03918&amp;layer=mapnik&amp;marker=50.03738%2C15.77975"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+    <p>Studentský e-shop s teniskami.</p>
+  </footer>
+
+  <aside id="cookie" class="cookie" aria-label="Informace o soukromí" hidden>
+    <div class="cookie-copy">
+      <span class="cookie-icon" aria-hidden="true">🍪</span>
+      <div>
+        <h2>Soukromí a cookies</h2>
+        <p>
+          Košík a zavření lišty si pamatuje prohlížeč.
+          Dodací údaje ukládáme ke zkušební objednávce.
+          Mapu na této stránce poskytuje OpenStreetMap.
+        </p>
+      </div>
+    </div>
+
+    <div class="cookie-action">
+      <span id="crumb" aria-hidden="true" hidden>·</span>
+      <p id="cookie-joke" role="status"></p>
+      <button class="button button-lime" id="cookie-button" type="button">
+        Rozumím
+      </button>
+    </div>
+  </aside>
+</body>
+</html>

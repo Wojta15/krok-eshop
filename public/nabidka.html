@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191c18">
+  <title>Katalog | KROK</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/shop.js"></script>
+</head>
+<body data-page="nabidka">
+<a class="skip" href="#main">Přejít na obsah</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="/">Domů</a>
+      <a href="/nabidka.html" aria-current="page">Katalog</a>
+      <a href="/o-nas.html">O nás</a>
+    </nav>
+    <a class="cart-link" href="/kosik.html">
+      <span class="bag" aria-hidden="true"></span> Košík <span id="cart-count">0</span>
+    </a>
+    
+  </div>
+</header>
+<main id="main">
+
+<section class="section catalog" aria-labelledby="catalog-title">
+  <div class="section-head">
+    <div><p class="eyebrow"><span></span> Městská obuv</p><h1 id="catalog-title">Katalog tenisek<span>.</span></h1></div>
+    <p id="catalog-count"></p>
+  </div>
+  <div class="product-grid" id="products" aria-live="polite"><p>Načítám produkty…</p></div>
+</section>
+</main>
+<footer class="site-footer">
+  <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+  <p>Studentský e-shop s teniskami.</p>
+</footer>
+<aside id="cookie" class="cookie" aria-label="Informace o soukromí" hidden>
+  <div class="cookie-copy">
+    <span class="cookie-icon" aria-hidden="true">🍪</span>
+    <div>
+      <h2>Soukromí a cookies</h2>
+      <p>Košík a zavření lišty si pamatuje prohlížeč. Dodací údaje ukládáme ke zkušební objednávce.</p>
+    </div>
+  </div>
+  <div class="cookie-action">
+    <span id="crumb" aria-hidden="true" hidden>·</span>
+    <p id="cookie-joke" role="status"></p>
+    <button class="button button-lime" id="cookie-button" type="button">Rozumím</button>
+  </div>
+</aside>
+</body>
+</html>

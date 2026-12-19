@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191c18">
+  <title>Košík | KROK</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/shop.js"></script>
+</head>
+<body data-page="kosik">
+<a class="skip" href="#main">Přejít na obsah</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="/">Domů</a>
+      <a href="/nabidka.html">Katalog</a>
+      <a href="/o-nas.html">O nás</a>
+    </nav>
+    <a class="cart-link" href="/kosik.html" aria-current="page">
+      <span class="bag" aria-hidden="true"></span> Košík <span id="cart-count">0</span>
+    </a>
+  
+  </div>
+</header>
+<main id="main">
+
+<section class="section cart-section">
+  <div class="section-head"><div><a class="text-link back" href="/nabidka.html"><span class="arrow left" aria-hidden="true"></span> Zpět do katalogu</a><h1>Košík<span>.</span></h1></div></div>
+  <p id="cart-message" role="status"></p>
+  <div class="cart-layout" id="cart-layout" hidden>
+    <div id="cart-items"></div>
+    <aside class="summary">
+      <h2>Souhrn</h2>
+      <p class="summary-total"><span>Celkem</span> <strong id="cart-total"></strong></p>
+      <button class="button button-dark" id="checkout-button" type="button" aria-controls="checkout" aria-expanded="false">Objednat <span class="arrow right" aria-hidden="true"></span></button>
+    </aside>
+  </div>
+  <section class="checkout" id="checkout" hidden>
+    <h2>Dodací údaje</h2>
+    <p>Jde o zkušební objednávku. Použij vymyšlené údaje.</p>
+    <form id="order-form" novalidate>
+      <div class="fields">
+        <label>Jméno <input name="firstName" required autocomplete="given-name"><small data-error="firstName"></small></label>
+        <label>Příjmení <input name="lastName" required autocomplete="family-name"><small data-error="lastName"></small></label>
+        <label>E-mail <input name="email" type="email" required autocomplete="email"><small data-error="email"></small></label>
+        <label>Telefon <input name="phone" type="tel" required autocomplete="tel"><small data-error="phone"></small></label>
+        <label class="wide">Ulice a číslo domu <input name="street" required autocomplete="street-address"><small data-error="street"></small></label>
+        <label>Město <input name="city" required autocomplete="address-level2"><small data-error="city"></small></label>
+        <label>PSČ <input name="zip" required inputmode="numeric" autocomplete="postal-code"><small data-error="zip"></small></label>
+      </div>
+      <p id="form-message" role="status"></p>
+      <button type="submit" class="button button-dark">Dokončit objednávku <span class="arrow right" aria-hidden="true"></span></button>
+    </form>
+  </section>
+  <section class="checkout" id="order-success" role="status" hidden></section>
+</section>
+</main>
+<footer class="site-footer">
+  <a class="logo" href="/" aria-label="KROK, domů">KROK<span>.</span></a>
+  <p>Studentský e-shop s teniskami.</p>
+</footer>
+<aside id="cookie" class="cookie" aria-label="Informace o soukromí" hidden>
+  <div class="cookie-copy">
+    <span class="cookie-icon" aria-hidden="true">🍪</span>
+    <div>
+      <h2>Soukromí a cookies</h2>
+      <p>Košík a zavření lišty si pamatuje prohlížeč. Dodací údaje ukládáme ke zkušební objednávce.</p>
+    </div>
+  </div>
+  <div class="cookie-action">
+    <span id="crumb" aria-hidden="true" hidden>·</span>
+    <p id="cookie-joke" role="status"></p>
+    <button class="button button-lime" id="cookie-button" type="button">Rozumím</button>
+  </div>
+</aside>
+</body>
+</html>
